@@ -8,7 +8,7 @@ Plugins do not contain executable code. There is no public C++, DLL, script, HTT
 > Plugin API v1 targets only the **1st-gen DCC Advanced Version** (`reforge-first-gen-rev-b-v1`). The 1st-gen DCC Basic Version does not support plugins, and neither do 2nd-gen DCC boards.
 
 > [!NOTE]
-> This guide documents the plugin v1 authoring contract while plugin support is still under development. **Reforge Advanced Plugin Alpha 1** can import, validate, configure, enable, update, and remove packages and expose enabled plugin functions in the custom-template editor. Firmware export, on-device adapters, and live plugin-value rendering remain unfinished. Plugins are not included in Reforge 1.0.0 Beta 2.
+> This guide documents the plugin v1 authoring contract for the current Advanced release. The current release can import, validate, configure, enable, update, and remove packages, expose enabled plugin functions in the custom-template editor, export supported firmware data, and render live values for supported passive CAN and digital-input paths.
 
 ## Table of contents
 
@@ -100,12 +100,12 @@ The plugin API is expressed through manifest fields rather than callable code en
 
 | Surface | Manifest value | Purpose | Current app support |
 | --- | --- | --- | --- |
-| Passive CAN input | `runtime.kind: "canSignals"` | Decode receive-only CAN frames into functions. | Manifest/package validation implemented; device runtime pending. |
-| Digital input | `runtime.kind: "gpioDigital"` | Read a switch or conditioned digital signal. | Manifest/package validation implemented; device runtime pending. |
+| Passive CAN input | `runtime.kind: "canSignals"` | Decode receive-only CAN frames into functions. | Manifest/package validation and supported device runtime are implemented. |
+| Digital input | `runtime.kind: "gpioDigital"` | Read a switch or conditioned digital signal. | Manifest/package validation and supported device runtime are implemented. |
 | Fixed author settings | `configuration.kind: "declaredSettings"` | Show typed settings declared by the package. | UI and persistence implemented. |
-| User-created CAN fields | `configuration.kind: "canSignalMappings"` | Let users define up to 16 CAN fields in Reforge Settings. | UI, validation, persistence, and editor function discovery implemented; device runtime pending. |
-| Plugin functions | `functions` | Publish typed values to the custom-template Function picker. | Catalog and editor discovery implemented; live values pending. |
-| Main-screen alerts | `mainScreenWidgets` | Declare bounded, host-rendered alert content and triggers. | Contract validation exists; editor/runtime support is pending. |
+| User-created CAN fields | `configuration.kind: "canSignalMappings"` | Let users define up to 16 CAN fields in Reforge Settings. | UI, validation, persistence, editor function discovery, firmware export, and supported device runtime are implemented. |
+| Plugin functions | `functions` | Publish typed values to the custom-template Function picker. | Catalog, editor discovery, firmware export, and live values are implemented for supported paths. |
+| Main-screen alerts | `mainScreenWidgets` | Declare bounded, host-rendered alert content and triggers. | Contract validation and supported editor/runtime behavior are implemented. |
 | Plugin-owned screens | `screens` | Reserved manifest field. | Not supported; keep it empty. |
 
 ## Permissions
