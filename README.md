@@ -1,13 +1,13 @@
 # Reforge
 
-First-generation Reforge Basic and Advanced climate-control display conversions are **open for preorder** for compatible 1991–1997 Mitsubishi 3000GT and Dodge Stealth vehicles with digital climate control. Reforge is a mail-in conversion service, not a self-install kit. The factory climate-control computer and controls remain in place.
+First-generation Reforge Basic and Advanced climate-control display conversions are available for compatible 1991–1997 Mitsubishi 3000GT and Dodge Stealth vehicles with digital climate control when the corresponding product is in stock. Reforge is a mail-in conversion service, not a self-install kit. The factory climate-control computer and controls remain in place.
 
 | Version | Best for | Preorder |
 | --- | --- | --- |
 | **Basic** | A fixed OEM-style display of live factory climate information. | [Preorder Basic](https://reforge.gonzoinc.com/product/reforge-1st-gen-climate-control-basic-preorder-deposit/) |
 | **Advanced** | Custom templates, app uploads, touchscreen settings, screensavers, and plugin support. | [Preorder Advanced](https://reforge.gonzoinc.com/product/reforge-1st-gen-climate-control-advanced-preorder-deposit/) |
 
-Each preorder requires a **$100 non-refundable deposit per unit**, credited toward the final conversion price. The current conversion prices are $500 for Basic and $575 for Advanced, before selected add-ons and return shipping. Preorders close **November 15, 2026 at 11:59 PM Eastern**. Read the product pages for compatibility, options, timing, and the full deposit terms. **Do not mail your unit with the deposit**; shipping instructions follow final payment.
+Each preorder requires a **$100 non-refundable deposit per unit**, credited toward the final conversion price. The current conversion prices are $500 for Basic and $575 for Advanced, before selected add-ons and return shipping. Availability and current terms are shown on the product pages. **Do not mail your unit with the deposit**; shipping instructions follow final payment.
 
 The [Reforge website](https://reforge.gonzoinc.com/) is the source for current product and ordering information. This repository provides Windows app downloads, documentation, and app issue tracking. The available app installers and firmware packages have their own release status; a release labeled beta or alpha is still an early software build.
 
@@ -35,7 +35,7 @@ The [Reforge website](https://reforge.gonzoinc.com/) is the source for current p
 
 Browse the [official Releases page](https://github.com/gonzoinc/reforge/releases) for the Windows installer, firmware packages, checksums, and release notes. Check each release's version, requirements, and limitations before installing. Verify downloaded files against their published SHA-256 checksums.
 
-The installer is unsigned. Follow the [SmartScreen instructions below](#installing-unsigned-reforge-builds-on-windows) if Windows blocks a verified download. The app can update **Advanced** firmware over USB; Basic needs a separate compatible flashing workflow.
+The installer is unsigned. Follow the [SmartScreen instructions below](#installing-unsigned-reforge-builds-on-windows) if Windows blocks a verified download. The combined installer includes the Basic Firmware Updater and the Advanced firmware updater. Each updater verifies the connected display before writing firmware over USB.
 
 > [!IMPORTANT]
 > Preordering a first-generation conversion does not change the status of individual app or firmware releases. Check the notes for the specific download you use. Software build checks alone do not establish hardware acceptance.
@@ -48,7 +48,7 @@ Reforge is a Windows desktop application for creating, managing, and uploading d
 
 ## 🔧 Basic and Advanced Display Versions
 
-Two Reforge display versions are available to preorder as first-generation mail-in conversions. Both replace the original display and show live factory climate-control information, but they offer different levels of customization. The current preorder is for a conversion service, not a retail display or a self-install kit.
+Two Reforge display versions are available as first-generation mail-in conversions when their product status is in stock. Both replace the original display and show live factory climate-control information, but they offer different levels of customization. The current preorder is for a conversion service, not a retail display or a self-install kit.
 
 > [!IMPORTANT]
 > A 1st-gen DCC does not automatically include the Advanced features. Custom templates, multiple template slots, app/USB/Bluetooth template uploads, touchscreen settings, user-adjustable and automatic dimming, screensavers, and plugins require the **1st-gen DCC Advanced Version**. The 1st-gen DCC Basic Version does not support those features.
@@ -77,14 +77,14 @@ Basic is the simple OEM-style version. It starts directly into the built-in `1st
 
 ### Advanced
 
-The **1st-gen DCC Advanced Version** is the customizable 1st-gen product. It supports Reforge templates, two on-device template slots, app/USB/Bluetooth template uploads, touchscreen controls, persistent brightness and automatic dim/black settings, screensavers, and Plugin API v1. The 1st-gen DCC Basic Version does not support those features. Plugin API v1 also does not support 2nd-gen DCC boards.
+The **1st-gen DCC Advanced Version** is the customizable 1st-gen product. It supports Reforge templates, two on-device template slots, app/USB/Bluetooth template uploads, touchscreen controls, persistent brightness and automatic dim/black settings, screensavers, and Plugin API v1. Advanced units require an SD card for stored templates and media; current firmware stages card data before loading it into RAM for faster startup. Screensavers accept GIF, MP4, and MOV media up to 10 seconds, with 2, 3, or 6 fps export options. The 1st-gen DCC Basic Version does not support those features. Plugin API v1 also does not support 2nd-gen DCC boards.
 
 See [Building Reforge Plugins](plugin.md) for the package format, available inputs, manifest examples, and current development status.
 
 Complete examples are available in the [reference plugins folder](plugins/README.md), including the configurable [Reforge CAN Mapper](plugins/can-mapper/README.md).
 
 > [!NOTE]
-> Advanced plugin support remains limited to the **1st-gen DCC Advanced Version**. Firmware export and live on-device plugin data are not complete yet.
+> Plugin support remains limited to the **1st-gen DCC Advanced Version**. The current release supports plugin installation, configuration, firmware export, and live on-device plugin data for the supported passive CAN and digital-input paths.
 
 > [!TIP]
 > 📣 **Follow [Reforge on Facebook](https://www.facebook.com/reforge3s/) for project updates and release news.** Visit [reforge.gonzoinc.com](https://reforge.gonzoinc.com/) for current preorder information.
@@ -105,7 +105,7 @@ Application source code, firmware source code, hardware designs, PCB files, manu
 
 ## 🖥️ System Requirements
 
-- Windows 10 or Windows 11, 64-bit.
+- Windows 10 version 2004/build 19041 or later, or Windows 11, 64-bit. The installer requires administrator access.
 - The installer includes the required .NET desktop runtime; a separate .NET installation is not required.
 
 ## 📦 Downloading Reforge
