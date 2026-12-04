@@ -18,7 +18,6 @@ The [Reforge website](https://reforge.gonzoinc.com/) is the source for current p
 <h3 align="center">Connecting legacy to tomorrow.</h3>
 
 <p align="center">
-  <img alt="First-generation preorders open" src="https://img.shields.io/badge/1ST--GEN-PREORDERS%20OPEN-C79B29?style=for-the-badge">
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/WINDOWS-10%20%7C%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white">
   <img alt="License: PolyForm Noncommercial" src="https://img.shields.io/badge/LICENSE-NONCOMMERCIAL-FF8012?style=for-the-badge">
 </p>
