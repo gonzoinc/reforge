@@ -3,7 +3,7 @@
 Reforge CAN Mapper is a configurable, receive-only CAN plugin for the **1st-gen DCC Advanced Version**. It lets a user describe CAN fields in Reforge Settings and then use those values as functions in custom display templates.
 
 > [!IMPORTANT]
-> This package can be imported by **Reforge Advanced Plugin Alpha 1** for app-side testing. Firmware export and live on-device CAN rendering are not complete, and plugins are not included in Reforge 1.0.0 Beta 2.
+> This package can be imported by the current Reforge Advanced release. Firmware export and live on-device CAN rendering are supported for the documented passive CAN path.
 
 > [!WARNING]
 > Never connect vehicle CAN-H or CAN-L directly to the Reforge expansion connector. A separately powered, 3.3 V-safe CAN transceiver or interface circuit is required.
@@ -69,7 +69,7 @@ After enabling the plugin, open a user-created custom template in the screen edi
 See [Bind plugin data to an asset](../../plugin.md#bind-plugin-data-to-an-asset) for the complete workflow. Alarm support uses the same mapped function; see [Add an alarm or alert](../../plugin.md#add-an-alarm-or-alert).
 
 > [!NOTE]
-> Type-aware live previews, alarm editing, firmware export, and on-device plugin rendering are still being completed. Graph assets and the finished Graph workflow are also coming soon.
+> Type-aware live previews, alarm editing, firmware export, and on-device plugin rendering are supported for the documented passive CAN path. Graph assets and the finished Graph workflow remain separate future work.
 
 ## Adapt the reference
 
