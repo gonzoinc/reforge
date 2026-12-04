@@ -2,10 +2,10 @@
 
 First-generation Reforge Basic and Advanced climate-control display conversions are available for compatible 1991–1997 Mitsubishi 3000GT and Dodge Stealth vehicles with digital climate control when the corresponding product is in stock. Reforge is a mail-in conversion service, not a self-install kit. The factory climate-control computer and controls remain in place.
 
-| Version | Best for | Preorder |
+| Version | Best for | Product |
 | --- | --- | --- |
-| **Basic** | A fixed OEM-style display of live factory climate information. | [Preorder Basic](https://reforge.gonzoinc.com/product/reforge-1st-gen-climate-control-basic-preorder-deposit/) |
-| **Advanced** | Custom templates, app uploads, touchscreen settings, screensavers, and plugin support. | [Preorder Advanced](https://reforge.gonzoinc.com/product/reforge-1st-gen-climate-control-advanced-preorder-deposit/) |
+| **Basic** | A fixed OEM-style display of live factory climate information. | [Basic conversion](https://reforge.gonzoinc.com/product/reforge-1st-gen-digital-climate-control-conversion-basic/) |
+| **Advanced** | Custom templates, app uploads, touchscreen settings, screensavers, and plugin support. | [Advanced conversion](https://reforge.gonzoinc.com/product/reforge-1st-gen-digital-climate-control-conversion-advanced/) |
 
 Each preorder requires a **$100 non-refundable deposit per unit**, credited toward the final conversion price. The current conversion prices are $500 for Basic and $575 for Advanced, before selected add-ons and return shipping. Availability and current terms are shown on the product pages. **Do not mail your unit with the deposit**; shipping instructions follow final payment.
 
