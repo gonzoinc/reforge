@@ -1,0 +1,15 @@
+name: General support
+description: Ask about setup, compatibility or using Reforge.
+labels:
+- question
+body:
+- type: markdown
+  attributes:
+    value: For a fault, choose Hardware or application issue. If the unit is unresponsive, contact us using the email on your warranty card.
+- type: textarea
+  id: question
+  attributes:
+    label: Your question
+    description: What are you trying to do? Tell us where you got stuck.
+  validations:
+    required: true

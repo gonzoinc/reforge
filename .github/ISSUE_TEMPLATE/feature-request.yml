@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an improvement to Reforge.
+labels:
+- enhancement
+body:
+- type: textarea
+  id: problem
+  attributes:
+    label: What problem would this solve?
+    description: Describe the task and how you handle it today.
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: What should change?
+    description: Give an example of how you would use this feature.
+  validations:
+    required: true
