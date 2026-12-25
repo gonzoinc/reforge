@@ -4,11 +4,11 @@ Copyright (c) 2026 Gonzo Inc. and project contributors.
 
 Required Notice: Reforge official compiled software is licensed for personal, educational, repair, hobby, research, and other noncommercial community use only. Commercial use, resale, paid installation, bundling with sold hardware or services, hosted services, or competing products requires a separate written commercial license from the project owner.
 
-Required Notice: This repository distributes compiled Reforge beta software only. It does not publish or grant access to application source code, firmware source code, hardware designs, PCB files, schematics, Gerbers, bills of materials, manufacturing data, or other unpublished project materials.
+Required Notice: Reforge releases distribute compiled Windows applications and firmware. The repository also contains documentation and selected reference examples, including CAN interface design files. Publication of these examples does not grant access to unpublished application or firmware source code, production hardware designs or manufacturing data.
 
 Required Notice: Reforge names, logos, branding, official build marks, and other source-identifying marks are reserved. This license does not grant trademark rights.
 
-Unless a release or file states different terms, official Reforge beta binaries and project-created documentation published in this repository are licensed under the PolyForm Noncommercial License 1.0.0 below.
+Unless a release or file states different terms, official Reforge binaries and project-created documentation published in this repository are licensed under the PolyForm Noncommercial License 1.0.0 below.
 
 The standard PolyForm terms are reproduced without modification. The Required Notice lines above identify the licensed distribution and retained rights. Nothing in these terms requires the project owner to publish source code or other unpublished materials.
 

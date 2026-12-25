@@ -1,17 +1,15 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+## Supported versions
 
-Until the first public beta is released, no public version is supported. After release, security fixes will target the newest available beta unless a release note states otherwise.
+Security fixes target the [latest stable Reforge bundle](https://github.com/gonzoinc/reforge/releases/latest) unless a release note specifies another version. The Windows app and display firmware have separate version numbers. Include both in your report.
 
-## Reporting A Security Vulnerability
+## Report a vulnerability privately
 
-Do **not** report a suspected security vulnerability in a public issue.
+Do not post vulnerability details, logs or attachments in public issues.
 
-Use GitHub's private vulnerability reporting feature for this repository when it is available so the report and follow-up remain confidential. Include the affected Reforge version, a clear description, reproduction steps or proof of concept when safe, and the potential impact.
+1. Use [GitHub private vulnerability reporting](https://github.com/gonzoinc/reforge/security/advisories/new) if available.
+2. If that option is unavailable, email **reforge@gonzoinc.com** with the subject **Security contact request**. Ask for a private reporting channel. Keep technical details out of this first message.
+3. In the private channel, include the affected edition and versions, a description, the potential impact and safe steps to reproduce the problem. Remove credentials, secrets and personal information.
 
-If the private-reporting option is not visible, open a public issue titled `Security contact request` without technical details, logs, or attachments. A maintainer will arrange a private reporting channel.
-
-Ordinary crashes, visual problems, workflow errors, and other non-security defects should use the public [app bug form](https://github.com/gonzoinc/reforge/issues/new?template=bug-report.yml).
-
-Do not include credentials, personal information, or secrets in either type of report.
+For ordinary faults and support questions, use [Reforge Support](https://reforge.gonzoinc.com/support/#tickets).

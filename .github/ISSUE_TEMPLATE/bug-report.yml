@@ -33,6 +33,7 @@ body:
     label: Application version
     description: In Advanced, select the Reforge logo. In Basic, select About Reforge or check the first line of the update log. Read the app version.
     options:
+    - 1.1.1
     - 1.1.0
     - 1.0.0
   validations:
