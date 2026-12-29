@@ -1,6 +1,8 @@
 # Support and contributions
 
-Start with the [version-specific guides](https://reforge.gonzoinc.com/support/) and [existing issues](https://github.com/gonzoinc/reforge/issues).
+Check the [version-specific guides](https://reforge.gonzoinc.com/support/) first. For warranty claims or a unit that does not respond, use the email address on your warranty card. For suspected vulnerabilities, follow the [security policy](SECURITY.md).
+
+Before you open a new issue, search [existing issues](https://github.com/gonzoinc/reforge/issues). Remove the `is:open` filter to include closed reports. Enter your edition and the exact error message or a short description of the problem. Check matching reports for a solution.
 
 ## Choose a form
 
@@ -10,11 +12,22 @@ Start with the [version-specific guides](https://reforge.gonzoinc.com/support/) 
 
 ## Find the log
 
-In version 1.1.1, select **About Reforge** in Basic or the Reforge logo in Advanced. Select **Open log folder** beside the app version. Check **Reforge.log** and attach that one file. In earlier versions, use **Copy full log** in Basic or expand **Upload details** for an Advanced transfer error.
+In version 1.1.1, each edition reuses one file named `Reforge.log`.
+
+1. In Basic, select **About Reforge**. In Advanced, select the Reforge logo.
+2. In **About Reforge**, select **Open log folder** beside the app version.
+3. Review `Reforge.log` before you attach it to the issue.
+
+You can also paste the folder path for your edition into the File Explorer address bar and press Enter.
+
+- Basic — `%LOCALAPPDATA%\Reforge\Logs\Basic`
+- Advanced — `%LOCALAPPDATA%\Reforge\Logs\Advanced`
+
+In earlier versions, select **Copy full log** under **Update log** in Basic. For an Advanced transfer error, expand **Upload details**. Paste only the relevant error after you remove private information. If no log is available, use **General support**.
 
 ## Keep private information out of public tickets
 
-Review all attachments. Remove personal information, order numbers, credentials, private keys and confidential files. Use the email on your warranty card for warranty claims or an unresponsive unit. Follow the [security policy](SECURITY.md) for suspected vulnerabilities.
+**GitHub issues and their attachments are public.** Check all text, screenshots and files before you post. Remove personal information, order numbers, credentials, private keys, local paths and device IDs from the copy you share. Do not attach confidential files. For a diagnostic report, attach only the reviewed `Reforge.log` from the affected edition.
 
 ## Code Contributions
 
