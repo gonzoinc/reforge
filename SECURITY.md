@@ -2,14 +2,26 @@
 
 ## Supported versions
 
-Security fixes target the [latest stable Reforge bundle](https://github.com/gonzoinc/reforge/releases/latest) unless a release note specifies another version. The Windows app and display firmware have separate version numbers. Include both in your report.
+Security updates are provided for the [latest stable release](https://github.com/gonzoinc/reforge/releases/latest) of Reforge Basic and Advanced, including Windows applications and display firmware.
 
-## Report a vulnerability privately
+Users of older releases must upgrade to the latest stable release to receive security fixes.
 
-Do not post vulnerability details, logs or attachments in public issues.
+## Reporting a vulnerability
 
-1. Use [GitHub private vulnerability reporting](https://github.com/gonzoinc/reforge/security/advisories/new) if available.
-2. If that option is unavailable, email **reforge@gonzoinc.com** with the subject **Security contact request**. Ask for a private reporting channel. Keep technical details out of this first message.
-3. In the private channel, include the affected edition and versions, a description, the potential impact and safe steps to reproduce the problem. Remove credentials, secrets and personal information.
+Do not disclose security vulnerabilities through public GitHub issues.
 
-For ordinary faults and support questions, use [Reforge Support](https://reforge.gonzoinc.com/support/#tickets).
+1. Submit a [private vulnerability report through GitHub](https://github.com/gonzoinc/reforge/security/advisories/new).
+2. If private reporting is unavailable, email **reforge@gonzoinc.com** with the subject **Security contact request**.
+3. Do not include technical details in the initial email.
+
+Include the following information in the private report:
+
+- Product edition.
+- Application and firmware versions.
+- Description of the vulnerability.
+- Potential impact.
+- Steps to reproduce the problem.
+
+Remove passwords, credentials and personal information before submission.
+
+For ordinary hardware problems, software defects and support requests, use [Reforge Support](https://reforge.gonzoinc.com/support/#tickets).
